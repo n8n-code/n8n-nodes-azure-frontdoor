@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevAzureFrontdoor",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-azure-frontdoor"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-azure-frontdoor?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}
